@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bouncing Ball</title>
+    <style>
+        body{
+            margin:0;
+            height:100vh;
+            background:linear-gradient(to right, #74ebd5,#9face6);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            /* justify-content:center; This horizontally centers the.container in the body */
+            /* align-items:center;This vertically centers the .container in the body. */
+            /* Therefore, the container is centered both ways horizontally as well as vertically ie.the blue box stays perfectly centered in the middle of the screen */
+        }
+        .container{
+            width:90%;
+            /* This sets the width of the .container to 90% of its parent's width */
+            height:150px;
+            /* The blue box will always be exactly 150 pixels tall, no matter the screen size */
+            /* Since you've also set overflow:hidden; this height restrics how far the ball can bounce vertically-anything outside this height will be hidden */
+            background:linear-gradient(to right,#0000ff,#0011ff);
+            border-radius:10px;
+            overflow:hidden;
+            position:relative;
+            /* It sets the .container as a reference point for any absolutely positioned child elements */
+            .ball{
+                width:60px;
+                height:60px;
+                background:radial-gradient(circle at 30% 30%, red, darkred);
+                border-radius:50%;
+                position:absolute;
+                /* it will be positioned relative to the .container, not the whole page because .container is positioned relabtive */
+                bottom:0;
+                /* positions the bottom edge of the ball exactly at the bottom edge of the .container */
+                /* So the ball starts sitting on the floor of the blue box. */
+                left:0;
+                /* Positions the left edge of the ball exactly at the the left edge of the .container*/
+                /* So the ball starts from the leftmost side of the box. */
+                animation: bounce 2s ease-in-out infinite, moveX 4s linear infinite;
+            }
+            @keyframes bounce{
+                0%, 100%{
+                    bottom:0;
+                    /* Ball is on the floor of the container */
+                }
+                50%{
+                    bottom:60px;
+                    /* Ball moves up 60px up from the bottom */
+                }
+            }
+            @keyframes moveX{
+                0%{
+                    left:0;
+                    /* The ball starts at the left edge of the .contiainer
+                    means the ball's left side is touching the container's left edge */
+                }
+                50%{
+                    left:calc(100%-60px);
+                    /* The ball moves to the right side of the container */
+                    /* calc(100%-60px) ensures the ball doesn't overflow out of the box:
+                    100% = full width of container
+                    60px:widthof the ball  */
+                }
+                100%{
+                    left:0;
+                    /* The ball returns to the left edge again. */
+                }
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="ball"></div>
+    </div>
+</body>
+
+</html>

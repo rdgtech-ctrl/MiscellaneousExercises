@@ -1,0 +1,54 @@
+*{
+    box-sizing: border-box;
+    /*content box will shrink to make space for padding and border.*/
+    font-family: sans-serif;
+}
+.container{
+    /* background-color: aqua; */
+    max-width: 800px;
+    margin:40px auto;
+    /*auto:centers the element horizontally(especially for block-level elements like<div> if it has a fixed width.*/
+    padding: 10px;
+}
+.card{
+    display:flex;
+    gap:16px;
+    margin-bottom: 20px;
+    border : 1px solid #ccc;
+    border-radius: 8px;
+    overflow:hidden;
+    background:#fff;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+.thumbnail{
+    position: relative;
+    min-width: 180px;
+}
+.thumbnail img{
+    width:100%;
+    display:block;
+    /*Makes sure that img takes 100% width of their container*/
+}
+.duration{
+    position:absolute;
+    bottom:8px;
+    right:8px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color:white;
+    font-size:12px;
+    padding:2px 6px;
+    border-radius: 4px;
+}
+.info{
+    padding:12px 8px;
+}
+.info h3{
+    margin: 0;
+    font-size:16px;
+    color:#333;
+}
+.info p {
+    margin:4px 0 0 ;
+    color:#666;
+    font-size:14px;
+}

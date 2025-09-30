@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            height: 121px;
+            width: 121px;
+            background-color: red;
+            border-radius: 100%;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            animation: animateX 3s linear infinite, animateY 1s ease-out infinite alternate;
+
+            /* alternate matlab jaise gaya tha waise hi wapas aye ga */
+        }
+
+        .container {
+            position: relative;
+            height: 80vh;
+            /* The viewport is the visible area of the browser window(excluding toolbars or scrollbars) */
+            /* vh makes your design responsive to different screen sizes(mobile,tablet,desktop) */
+            /* 80vh container will takes up 80% of the screen height */
+            width: 80vw;
+            background-color: blue;
+        }
+
+        /* This animation changes the horizontal position of an element
+         */
+        @keyframes animateX {
+            from {
+                left: 0;
+            }
+
+            to {
+                left: 100%
+            }
+
+        }
+
+        /* This animation changes the vertical position of an element */
+        @keyframes animateY {
+            from {
+                bottom: 0;
+            }
+
+            to {
+                bottom: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="box">
+        </div>
+    </div>
+</body>
+
+</html>

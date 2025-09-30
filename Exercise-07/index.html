@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Language Download Grid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* box-sizing:border-box make sure that when you set width or height, it includes padding and border inside that size.
+        Without this, padding and borders get added outside the size, which can break layouts. */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(to bottom, rgb(173, 159, 214), rgb(195, 64, 235));
+            padding-top: 40px;
+            padding-left: 40px;
+            padding-right: 40px;
+            padding-bottom: 10000px;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h2 {
+            font-size: 1.3em;
+            margin-bottom: 6px;
+        }
+
+        .card p {
+            font-size: 0.95em;
+            color: #555;
+            margin-bottom: 12px;
+        }
+
+        a {
+            display: inline-block;
+            margin: 6px;
+            padding:10px 16px;
+            text-decoration:none;
+            font-weight:bold;
+            border-radius:6px;
+            transition:background-color 0.3s ease;
+        }
+        .btn32{
+            background-color:#00a5cf;
+            color:white;
+        }
+        .btn32:hover{
+            background-color:#008db3;
+        }
+        .btn64{
+            background-color:#6cc24a;
+            color:white;
+        }
+        .btn64:hover{
+            background-color:#5aa53c;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="grid-container">
+        <div class="card">
+            <h2>English</h2>
+            <a href="ue_english_32.exe" class="btn32">Download 32-bit</a>
+            <a href="ue_english.exe" class="btn64">Download 64-bit</a>
+        </div>
+        <div class="card">
+            <h2>Deutsch</h2>
+            <p>German</p>
+            <a href="ue_deutsch_32.exe" class="btn32">Download 32-bit</a>
+            <a href="ue_deutsch.exe" class="btn64">Download 64-bit</a>
+        </div>
+        <div class="card">
+            <h2>Italiano</h2>
+            <p>Italian</p>
+            <a href="ue_italiano_32.exe" class="btn32">Download 32-bit</a>
+            <a href="ue_italiano.exe" class="btn64">Download 64-bit</a>
+        </div>
+        <div class="card">
+            <h2>Español</h2>
+            <p>Spanish</p>
+            <a href="ue_espanol_32.exe" class="btn32">Download 32-bit</a>
+            <a href="ue_espanol.exe" class="btn64">Download 64-bit</a>
+        </div>
+        <div class="card">
+            <h2>français</h2>
+            <p>French</p>
+            <a href="ue_francais_32.exe" class="btn32">Download 32-bit</a>
+            <a href="ue_francais.exe" class="btn64">Download 64-bit</a>
+        </div>
+        <div class="card">
+            <h2>Português brasileiro</h2>
+            <p>Brazilian Portuguese</p>
+            <a href="ue_portugues_32.exe" class="btn32">Download 32-bit</a>
+            <a href="ue_portugues.exe" class="btn64">Download 64-bit</a>
+        </div>
+        <div class="card">
+            <h2>日本</h2>
+            <p>Japanese</p>
+            <a href="ue_japanese_32.exe" class="btn32">Download 32-bit</a>
+            <a href="ue_japanese.exe" class="btn64">Download 64-bit</a>
+        </div>
+        <div class="card">
+            <h2>한국어</h2>
+            <p>Korean</p>
+            <a href="ue_korean_32.exe" class="btn32">Download 32-bit</a>
+            <a href="ue_korean.exe" class="btn64">Download 64-bit</a>
+        </div>
+        <div class="card">
+            <h2>中国</h2>
+            <p>Chinese</p>
+            <a href="ue_chinese_32.exe" class="btn32">Download 32-bit</a>
+            <a href="ue_chinese.exe" class="btn64">Download 64-bit</a>
+        </div>
+        <div class="card">
+            <h2>中國</h2>
+            <p>Traditional Chinese</p>
+            <a href="ue_traditional_32.exe" class="btn32">Download 32-bit</a>
+            <a href="ue_traditional.exe" class="btn64">Download 64-bit</a>
+        </div>
+    </div>
+</body>
+
+</html>
